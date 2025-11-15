@@ -22,13 +22,12 @@
             <p id="login-error" class="error-message"></p>
         </form>
 
-        <!-- Google Login Button -->
-<div style="text-align: center; margin-top: 10px;">
-    <button id="google-login-btn" class="btn btn-secondary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
-        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google Logo" width="20">
-        Continue with Google
-    </button>
-</div>
+        <div style="text-align: center; margin-top: 10px;">
+		    <button id="google-login-btn" class="btn btn-secondary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
+		        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google Logo" width="20">
+		        Continue with Google
+		    </button>
+		</div>
         <div class="form-toggle">
             <p id="toggle-to-register">Don't have an account? <span id="register-link" class="toggle-link">Register</span></p>
             <p id="toggle-to-login" class="hidden">Already have an account? <span id="login-link" class="toggle-link">Login</span></p>
@@ -64,24 +63,55 @@
         </section>
         
         <section class="features">
-            <div class="feature-card">
-    <div class="icon-bg">
-        <img src="brain.png" alt="Brain Logo" class="icon-img">
-    </div>
-    <h3>AI-Powered Guidance</h3>
-    <p>Get personalized career recommendations based on your interests and strengths.</p>
-</div>
+             <div class="feature-card">
+			    <div class="icon-bg">
+			        <img src="brain.png" alt="Brain Logo" class="icon-img">
+			    </div>
+			    <h3>AI-Powered Guidance</h3>
+			    <p>Get personalized career recommendations based on your interests and strengths.</p>
+			</div>
 
-<div class="feature-card">
-    <div class="icon-bg">
-        <img src="rocket.png" alt="Rocket Logo" class="icon-img">
-    </div>
-    <h3>Perfect Stream Match</h3>
-    <p>Find the ideal academic stream that aligns with your goals and abilities.</p>
-</div>
-
+			<div class="feature-card">
+			    <div class="icon-bg">
+			        <img src="rocket.png" alt="Rocket Logo" class="icon-img">
+			    </div>
+			    <h3>Perfect Stream Match</h3>
+			    <p>Find the ideal academic stream that aligns with your goals and abilities.</p>
+			</div>
         </section>
 
+        <section class="info-tools">
+            <h2 class="section-title">Explore Our AI-Powered Tools</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">🗺️</div>
+                    <h3>Career Path Simulator</h3>
+                    <p>Visualize your future. See where different academic choices can lead you in the next 5, 10, or 20 years.</p>
+                    <button class="btn btn-secondary tool-btn">Try Simulator</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">🧩</div>
+                    <h3>Skill-Gap Analyzer</h3>
+                    <p>Understand the skills you need for your dream career and get a personalized plan to acquire them.</p>
+                    <button class="btn btn-secondary tool-btn">Analyze Skills</button>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">🏆</div>
+                    <h3>Scholarship Engine</h3>
+                    <p>Access a curated database of national and state-level scholarships tailored to your profile.</p>
+                    <button class="btn btn-secondary tool-btn">Find Scholarships</button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Parent Dashboard</h3>
+                    <p>A dedicated portal for parents to track progress, and understand the financial ROI of different career paths.</p>
+                    <button class="btn btn-secondary tool-btn">View Dashboard</button>
+                </div>
+            </div>
+        </section>
         <section class="stats">
             <div class="stat-item">
                 <h2>500+</h2>
@@ -141,16 +171,14 @@
     </div>
 </div>    
 
-<!-- Floating chatbot icon -->
 <div class="chatbot-icon" id="chatbotIcon" title="Open chat">
-  <!-- Simple chat bubble SVG icon -->
   <svg viewBox="0 0 24 24">
     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
   </svg>
 </div>
 
 <div class="chatbot-container hide" id="chatbotContainer">
-  <div class="chat-header">💬 ANVESHA</div>
+  <div class="chat-header">💬 Anvesha</div>
   <div id="chat-box"></div>
   <div class="input-container">
     <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" />

@@ -630,3 +630,16 @@ if (googleLoginBtn) {
    
 });
 
+// --- Mock Tools Section Logic ---
+document.addEventListener('DOMContentLoaded', () => {
+    // Find all buttons with the class 'tool-btn'
+    const toolButtons = document.querySelectorAll('.tool-btn');
+
+    // Add a click event listener to each button
+    toolButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            // Show a simple alert message
+            alert('This feature is currently in development. Stay tuned!');
+        });
+    });
+});
